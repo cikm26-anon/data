@@ -1,0 +1,240 @@
+﻿samples;Morphospecies;Depth;Locality;ORF Type;Date;Site
+COL1Pcap;capitata;1-6;Gorgona;Tipo 1;201807;Azufrada-Planicie 
+Col1PcapH;damicornis C;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL1Pdam;damicornis A;1-6;Gorgona;Tipo 3;201807;Azufrada-Planicie 
+Col1PdamH;damicornis A;1-6;Gorgona;Tipo 3;201909;Azufrada-Hueco
+COL2Pcap;capitata;1-6;Gorgona;Tipo 1;201807;Azufrada-Planicie 
+Col2PcapH;capitata;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL2Pdam;damicornis B;1-6;Gorgona;Tipo 3;201807;Azufrada-Planicie 
+Col2PdamH;damicornis A;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL3Pcap;capitata;1-6;Gorgona;Tipo 1;201807;Azufrada-Planicie 
+Col3PcapH;capitata;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL3Pdam;damicornis A;1-6;Gorgona;Tipo 1;201807;Azufrada-Planicie 
+Col3PdamH;damicornis A;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL4Pcap;capitata;1-6;Gorgona;Tipo 1;201807;Azufrada-Planicie 
+Col4PcapH;capitata;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+COL4Pdam;damicornis A;1-6;Gorgona;Tipo 3;201807;Azufrada-Planicie 
+Col4PdamH;damicornis A;1-6;Gorgona;Tipo 3;201909;Azufrada-Hueco
+Col5PcapH;capitata;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+Col5PdamH;damicornis A;1-6;Gorgona;Tipo 1;201909;Azufrada-Hueco
+POC010AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC011AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC012AZUPROF;damicornis A;7-12;Gorgona;Tipo 3;202111;Azufrada-Prof
+POC013AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC014AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC015AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC01AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC01MAL;eydouxi;7-12;Malpelo;Tipo 1;201703;Arrecife 
+POC01PB;damicornis A;1-6;Gorgona;Tipo 1;202104;Playa Blanca Sur
+POC01PIZAbril;elegans;1-6;Gorgona;Tipo 1;201804;Pizarro
+POC01PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC01REM;verrucosa;1-6;Gorgona;Tipo 1;202011;Remanso
+POC01UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 2
+POC01VEN;eydouxi;1-6;Gorgona;Tipo 1;201804;La Ventana
+POC01VIU;damicornis A;7-12;Gorgona;Tipo 3;202104;Viudo
+POC02AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC02PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC02PIZ;elegans;1-6;Gorgona;Tipo 1;202104;Pizarro
+POC02REM;eydouxi;1-6;Gorgona;Tipo 1;202011;Remanso
+POC02UTR;damicornis C;1-6;Utria;Tipo 1;201912;La Chola 2
+POC02VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC02VIU;sp;7-12;Gorgona;Tipo 1;202104;Viudo
+POC03AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC03MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC03PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC03PIZ;eydouxi;1-6;Gorgona;Tipo 1;202104;Pizarro
+POC03PT;damicornis C;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC03REM;woodjonesi;1-6;Gorgona;Tipo 1;202011;Remanso
+POC03UTR;damicornis B;1-6;Utria;Tipo 3;201912;La Chola 2
+POC03VEN;damicornis A;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC03VIU;damicornis B;1-6;Gorgona;Tipo 3;202104;Viudo
+POC04AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC04MAL;eydouxi;>13;Malpelo;Tipo 1;202103;Altar de Virginia
+POC04PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC04PIZ;damicornis B;1-6;Gorgona;Tipo 3;202104;Pizarro
+POC04PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC04REM;woodjonesi;1-6;Gorgona;Tipo 1;202011;Remanso
+POC04UTR;damicornis B;1-6;Utria;Tipo 3;201912;La Chola 2
+POC04VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC04VIU;elegans;7-12;Gorgona;Tipo 1;202104;Viudo
+POC05AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC05MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara Fantasma
+POC05PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC05PIZ;elegans;1-6;Gorgona;Tipo 1;202104;Pizarro
+POC05PT;damicornis C;1-6;Golfo Cupica;Tipo 1;201912;Punta Tebada
+POC05UTR;damicornis B;1-6;Utria;Tipo 3;201912;La Chola 2
+POC05VEN;capitata;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC05VIU;eydouxi;7-12;Gorgona;Tipo 1;202104;Viudo
+POC06AZU;elegans;1-6;Gorgona;Tipo 1;201711;Azufrada-Transarrecife
+POC06AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Talud
+POC06MAL;woodjonesi;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC06PB;damicornis C;1-6;Gorgona;Tipo 1;202104;Playa Blanca Sur
+POC06PIZ;elegans;1-6;Gorgona;Tipo 1;202104;Pizarro
+POC06PT;capitata;1-6;Golfo Cupica;Tipo 1;201912;Punta Tebada
+POC06UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 2
+POC06VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC07AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC07MAL;sp;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC07PB;capitata;1-6;Gorgona;Tipo 1;202104;Playa Blanca Sur
+POC07PIZ;damicornis B;1-6;Gorgona;Tipo 3;202104;Pizarro
+POC07PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC07UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 2
+POC07VEN;capitata;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC08AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC08MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC08PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC08PIZ;elegans;1-6;Gorgona;Tipo 1;202104;Pizarro
+POC08PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC08UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC08VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC09AZUAbril;verrucosa;1-6;Gorgona;Tipo 1;201804;Azufrada-Talud
+POC09AZUPROF;damicornis A;7-12;Gorgona;Tipo 1;202111;Azufrada-Prof
+POC09MAL;elegans;>13;Malpelo;Tipo 1;202103;Cara del fantasma
+POC09PB;damicornis A;1-6;Gorgona;Tipo 3;202104;Playa Blanca Sur
+POC09PT;capitata;1-6;Golfo Cupica;Tipo 1;202104;Punta Tebada
+POC09UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC09VEN;capitata;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC10AZU;verrucosa;1-6;Gorgona;Tipo 1;201711;Azufrada-Transarrecife
+POC10MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC10PB;elegans;1-6;Gorgona;Tipo 1;202104;Playa Blanca Sur
+POC10PT;damicornis C;1-6;Golfo Cupica;Tipo 3;202104;Punta Tebada
+POC10UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC10VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC11MAL;elegans;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC11PT;capitata;1-6;Golfo Cupica;Tipo 1;201912;Punta Tebada
+POC11UTR;capitata;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC11VEN;eydouxi;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC12MAL;sp;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC12PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC12UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC12VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Ventana
+POC13AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Planicie 
+POC13MAL;woodjonesi;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC13PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC13UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC13VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC14AZU;capitata;1-6;Gorgona;Tipo 3;201711;Azufrada-Planicie 
+POC14MAL;capitata;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC14PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC14UTR;eydouxi;1-6;Utria;Tipo 1;201912;Punta Diego Externa
+POC14VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC15AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Talud
+POC15PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC15UTR;damicornis A;1-6;Utria;Tipo 3;201912;Punta Diego Interna
+POC15VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC16MAL;capitata;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC16PT;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Punta Tebada
+POC16UTR;damicornis A;1-6;Utria;Tipo 3;201912;Punta Diego Interna
+POC16VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC17PT;capitata;7-12;Golfo Cupica;Tipo 1;201912;Vidal Hundido
+POC17UTR;damicornis A;1-6;Utria;Tipo 3;201912;Punta Diego Interna
+POC17VEN;elegans;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC18PT;capitata;7-12;Golfo Cupica;Tipo 1;201912;Vidal Hundido
+POC18UTR;damicornis A;1-6;Utria;Tipo 3;201912;Punta Diego Interna
+POC18VEN;damicornis B;1-6;Gorgona;Tipo 1;202104;La Gomez
+POC19AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Talud
+POC19UTR;damicornis A;1-6;Utria;Tipo 3;201912;Punta Diego Interna
+POC19VEN;damicornis B;1-6;Gorgona;Tipo 3;202104;La Gomez
+POC20MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC21AZU;damicornis A;1-6;Gorgona;Tipo 1;201711;Azufrada-Talud
+POC21UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 4
+POC22MAL;woodjonesi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC22UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 4
+POC23UTR;damicornis B;1-6;Utria;Tipo 3;201912;La Chola 4
+POC24AZU;damicornis A;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC24MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC24UTR;damicornis A;7-12;Utria;Tipo 1;201912;La Chola 4
+POC25AZU;damicornis A;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC25MAL;sp;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC25UTR;damicornis A;7-12;Utria;Tipo 3;201912;La Chola 4
+POC26MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC26UTR;damicornis A;7-12;Utria;Tipo 3;201912;La Chola 4
+POC27MAL;effusa;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC28MAL;effusa;>13;Malpelo;Tipo 1;202103;Nevera
+POC28UTR;damicornis B;1-6;Utria;Tipo 1;201912;La Chola 6
+POC29MAL;elegans;>13;Malpelo;Tipo 1;202103;Nevera
+POC29UTR;damicornis B;1-6;Utria;Tipo 1;201912;La Chola 6
+POC30AZU;meandrina;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC30UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 6
+POC31AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC31UTR;damicornis B;1-6;Utria;Tipo 3;201912;La Chola 6
+POC32AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC33AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Hueco
+POC33MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC33UTR;capitata;1-6;Utria;Tipo 1;201912;La Chola 6
+POC34MAL;effusa;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC34UTR;damicornis A;1-6;Utria;Tipo 3;201912;La Chola 6
+POC35MAL;sp;7-12;Malpelo;Tipo 1;202103;Altar de Virginia
+POC35UTR;capitata;1-6;Utria;Tipo 1;201912;La Chola 6
+POC36MAL;elegans;>13;Malpelo;Tipo 1;202103;Altar de Virginia
+POC36UTR;capitata;1-6;Utria;Tipo 1;201912;La Chola 6
+POC37BS;capitata;7-12;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC38BS;capitata;7-12;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC39AZU;eydouxi;1-6;Gorgona;Tipo 1;201711;Azufrada-Talud
+POC39BS;damicornis A;7-12;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC39MAL;capitata;>13;Malpelo;Tipo 1;202103;Altar de Virginia
+POC40BS;damicornis A;7-12;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC40MAL;elegans;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC41AR;elegans;1-6;Gorgona;Tipo 1;201807;Arrecifito
+POC41BS;capitata;7-12;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC41MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC42BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC42MAL;elegans;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC43AR;eydouxi;1-6;Gorgona;Tipo 1;201904;Arrecifito
+POC43AZU;capitata;1-6;Gorgona;Tipo 1;201711;Azufrada-Planicie 
+POC43BS;damicornis A;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC43MAL;sp;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC44AR;eydouxi;1-6;Gorgona;Tipo 1;201904;Arrecifito
+POC44BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC44MAL;elegans;7-12;Malpelo;Tipo 1;202103;Arrecife 
+POC45AR;elegans;1-6;Gorgona;Tipo 1;210807;Arrecifito
+POC45BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC45MAL2011;sp;7-12;Malpelo;Tipo 1;2011;Arrecife 
+POC46BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC46MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC46MAL2011;sp;7-12;Malpelo;Tipo 1;2011;Arrecife 
+POC47BS;elegans;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC47MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC47MAL2011;sp;7-12;Malpelo;Tipo 1;2011;Arrecife 
+POC48BS;capitata;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC49BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC49MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC50BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC50MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC51BS_N701;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC51BS_N706;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC51MAL;eydouxi;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC52AZU;capitata;1-6;Gorgona;Tipo 1;201909;Azufrada-Talud
+POC52BS;elegans;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC52MAL;capitata;7-12;Malpelo;Tipo 1;202103;Cara del fantasma
+POC53BS;elegans;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC54BS;verrucosa;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC55BS;damicornis A;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC55MAL;capitata;>13;Malpelo;Tipo 1;202103;Cara del fantasma
+POC56BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC57BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC58BS;capitata;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC59BS;damicornis A;1-6;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC60BS;damicornis A;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC61BS;capitata;1-6;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POC62BS;capitata;7-12;Golfo Cupica;Tipo 1;201912;Bahia Solano
+POC63BS;damicornis A;7-12;Golfo Cupica;Tipo 3;201912;Bahia Solano
+POCBoya1_Abril2019;elegans;1-6;Gorgona;Tipo 1;202104;Azufrada-Planicie 
+POCColonia11;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia12;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia21;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia22;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia23;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia31;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia32;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia41;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia42;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia43;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia51;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia52;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia53;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia6-3;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia62;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia7-2;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCColonia7-3;damicornis A;1-6;Gorgona;Tipo 1;202111;Azufrada-Talud
+POCPeydH2;eydouxi;1-6;Gorgona;Tipo 1;202111;Azufrada-Hueco
